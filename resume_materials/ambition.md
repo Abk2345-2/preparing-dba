@@ -1,0 +1,6 @@
+# Ambition of my life
+
+I work like someone who respects and adds immense value to the things i am interested in. I have been a learner of business since university, i want to see myself dwell in the career of business. I read business books sidewise other than from my work. Personal MBA is one of my most favorite business books which taught me about organization, planning, brands, costs and a lot more concepts. I prefer to learn in my freetime and books are my best company. I did my university majors in industrial and systems engineering which was focussed on the concepts of Industry 4.0, having gone through diverse set of subjects like Supply Chain, Work System design, production planning and management, game theory, finance, accounting, product management, makes me suitable for business associate roles. 
+
+### Why do i want to do business and consulting projects:
+It gives the amazing opportunity to learn about real world large scale problems, investigate the root causes, bottlenecks, and capability of making effort with a team towards solving big problems
